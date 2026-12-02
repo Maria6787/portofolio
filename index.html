@@ -500,12 +500,75 @@ CREATE INDEX idx_logs_device_time ON firewall_logs (device_id, logged_at);
         <div class="mb-12 max-w-2xl">
           <h2 class="text-3xl font-bold tracking-tight">Projects</h2>
           <p class="mt-3 text-slate-600 dark:text-slate-400">
-            Live web apps, source code, and network infrastructure builds in progress.
+            Network infrastructure builds, live web apps, and cloud deployments.
           </p>
         </div>
-
+    
         <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          <!-- EDIT PROJECT 1 HERE  (LIVE PROJECT — E-Commerce) -->
+          
+          <!-- PROJECT 1: Enterprise Network (HERO PROJECT) -->
+          <article class="flex flex-col rounded-2xl border border-slate-200 bg-slate-50 p-6 transition hover:border-brand-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-950">
+            <div class="mb-4 flex items-center justify-between">
+              <span class="flex h-11 w-11 items-center justify-center rounded-lg bg-brand-600/10 text-brand-600">
+                <i data-lucide="network" class="h-5 w-5"></i>
+              </span>
+              <span class="rounded-full bg-emerald-500/10 px-2.5 py-1 text-xs font-semibold text-emerald-600 dark:text-emerald-400">Live Showcase</span>
+            </div>
+            <h3 class="text-lg font-semibold">Enterprise Network Topology & Security</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+              Designed and deployed a multi-region enterprise network using Cisco Packet Tracer. Implemented VLSM subnetting for efficient IP allocation, Multi-Area OSPF (Area 5) for dynamic routing, and Standard/Extended ACLs to enforce network security policies. Troubleshot OSPF adjacencies and physical interface mismatches to ensure 100% end-to-end connectivity.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Cisco Packet Tracer</span>
+              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">OSPF</span>
+              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">ACLs</span>
+              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">VLSM</span>
+            </div>
+            <a href="https://maria6787.github.io/enterprise-network-ospf-acl/" target="_blank" rel="noopener"
+              class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brand-600 transition hover:text-brand-700 dark:hover:text-brand-500">
+              View Live Showcase
+              <i data-lucide="external-link" class="h-4 w-4"></i>
+            </a>
+          </article>
+    
+          <!-- PROJECT 2: EventHub (Container Networking) -->
+          <article class="flex flex-col rounded-2xl border border-slate-200 bg-slate-50 p-6 transition hover:border-brand-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-950">
+            <div class="mb-4 flex items-center justify-between">
+              <span class="flex h-11 w-11 items-center justify-center rounded-lg bg-brand-600/10 text-brand-600"><i data-lucide="boxes" class="h-5 w-5"></i></span>
+              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-semibold text-brand-700 dark:text-brand-500">Source</span>
+            </div>
+            <h3 class="text-lg font-semibold">EventHub — Multi-Container Networking</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">Built a 3-tier app to practice container networking fundamentals: created an isolated bridge network where services communicate by hostname via Docker's embedded DNS (no hard-coded IPs), exposed only required ports to the host while keeping the database and cache private, and enforced startup ordering with healthchecks and depends_on conditions. Reinforced concepts of network isolation, port mapping, service discovery, and OS-level virtualization.</p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Docker</span>
+              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Docker Compose</span>
+              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Networking</span>
+              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Service Discovery</span>
+            </div>
+            <a href="https://github.com/Maria6787/eventhub" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brand-600 transition hover:text-brand-700 dark:hover:text-brand-500">View Code on GitHub
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>
+            </a>
+          </article>
+    
+          <!-- PROJECT 3: Courts (Live App) -->
+          <article class="flex flex-col rounded-2xl border border-slate-200 bg-slate-50 p-6 transition hover:border-brand-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-950">
+            <div class="mb-4 flex items-center justify-between">
+              <span class="flex h-11 w-11 items-center justify-center rounded-lg bg-brand-600/10 text-brand-600"><i data-lucide="calendar-check" class="h-5 w-5"></i></span>
+              <span class="rounded-full bg-emerald-500/10 px-2.5 py-1 text-xs font-semibold text-emerald-600 dark:text-emerald-400">Live</span>
+            </div>
+            <h3 class="text-lg font-semibold">Courts — Sewa Lapangan &amp; Sport Store</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">A production-deployed court-booking platform (padel &amp; badminton) built with Next.js, TypeScript, and Tailwind CSS, backed by Supabase (hosted PostgreSQL) for authentication and data. Deployed on Vercel with environment-based configuration, continuous deployment from GitHub, and Supabase Row-Level Security policies restricting data access per user. Implements a two-tier deposit payment flow, booking/refund lifecycle, and an admin dashboard.</p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Next.js</span>
+              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">TypeScript</span>
+              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Supabase</span>
+              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">PostgreSQL</span>
+              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Vercel CI/CD</span>
+            </div>
+            <a href="https://courts-app.vercel.app" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brand-600 transition hover:text-brand-700 dark:hover:text-brand-500">View Live Demo <i data-lucide="external-link" class="h-4 w-4"></i></a>
+          </article>
+    
+          <!-- PROJECT 4: E-Commerce (Web App) -->
           <article class="flex flex-col rounded-2xl border border-slate-200 bg-slate-50 p-6 transition hover:border-brand-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-950">
             <div class="mb-4 flex items-center justify-between">
               <span class="flex h-11 w-11 items-center justify-center rounded-lg bg-brand-600/10 text-brand-600">
@@ -520,18 +583,16 @@ CREATE INDEX idx_logs_device_time ON firewall_logs (device_id, logged_at);
             <div class="mt-4 flex flex-wrap gap-2">
               <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Next.js 15</span>
               <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">TypeScript</span>
-              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Tailwind CSS</span>
               <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">REST API</span>
             </div>
-            <!-- Live demo link. EDIT URL HERE -->
             <a href="https://finalproject-646vkk893-maria-s-projects-44c4e10e.vercel.app" target="_blank" rel="noopener"
               class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brand-600 transition hover:text-brand-700 dark:hover:text-brand-500">
               View Live Demo
               <i data-lucide="external-link" class="h-4 w-4"></i>
             </a>
           </article>
-
-          <!-- EDIT PROJECT 2 HERE  (LIVE PROJECT — To-Do List) -->
+    
+          <!-- PROJECT 5: To-Do List (Web App) -->
           <article class="flex flex-col rounded-2xl border border-slate-200 bg-slate-50 p-6 transition hover:border-brand-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-950">
             <div class="mb-4 flex items-center justify-between">
               <span class="flex h-11 w-11 items-center justify-center rounded-lg bg-brand-600/10 text-brand-600">
@@ -539,66 +600,26 @@ CREATE INDEX idx_logs_device_time ON firewall_logs (device_id, logged_at);
               </span>
               <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-semibold text-brand-700 dark:text-brand-500">Source</span>
             </div>
-            <h3 class="text-lg font-semibold">Pink Pastel To-Do List Application</h3>
+            <h3 class="text-lg font-semibold">Pink Pastel To-Do List App</h3>
             <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
-              A lightweight, responsive single-page task management app built with HTML5, Bootstrap 5, and vanilla JavaScript. Full CRUD task management with client-side form validation, real-time search filtering, a live clock, and localStorage persistence that keeps tasks across page refreshes — all wrapped in a custom pastel pink theme.
+              A lightweight, responsive single-page task management app built with HTML5, Bootstrap 5, and vanilla JavaScript. Full CRUD task management with client-side form validation, real-time search filtering, a live clock, and localStorage persistence that keeps tasks across page refreshes.
             </p>
             <div class="mt-4 flex flex-wrap gap-2">
               <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">HTML5</span>
               <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Bootstrap 5</span>
               <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Vanilla JS</span>
-              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">localStorage</span>
             </div>
-            <!-- Source code link. EDIT URL HERE (paste the To-Do List GitHub repo link) -->
             <a href="https://github.com/Maria6787/ToDOList.git" target="_blank" rel="noopener"
               class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brand-600 transition hover:text-brand-700 dark:hover:text-brand-500">
               View Code on GitHub
-              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/>
-              </svg>
-            </a>
-          </article>
-
-          <!-- Project 3: LIVE — Courts -->
-          <article class="flex flex-col rounded-2xl border border-slate-200 bg-slate-50 p-6 transition hover:border-brand-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-950">
-            <div class="mb-4 flex items-center justify-between">
-              <span class="flex h-11 w-11 items-center justify-center rounded-lg bg-brand-600/10 text-brand-600"><i data-lucide="calendar-check" class="h-5 w-5"></i></span>
-              <span class="rounded-full bg-emerald-500/10 px-2.5 py-1 text-xs font-semibold text-emerald-600 dark:text-emerald-400">Live</span>
-            </div>
-            <h3 class="text-lg font-semibold">Courts — Sewa Lapangan &amp; Sport Store</h3>
-            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">A production-deployed court-booking platform (padel &amp; badminton) built with Next.js, TypeScript, and Tailwind CSS, backed by Supabase (hosted PostgreSQL) for authentication and data. Deployed on Vercel with environment-based configuration, continuous deployment from GitHub, and Supabase Row-Level Security policies restricting data access per user. Implements a two-tier deposit payment flow, booking/refund lifecycle, and an admin dashboard. Focus: cloud deployment, managed database integration, environment &amp; secrets management, and CI/CD workflow.</p>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Next.js</span>
-              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">TypeScript</span>
-              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Supabase</span>
-              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">PostgreSQL</span>
-              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Vercel CI/CD</span>
-            </div>
-            <a href="https://courts-app.vercel.app" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brand-600 transition hover:text-brand-700 dark:hover:text-brand-500">View Live Demo <i data-lucide="external-link" class="h-4 w-4"></i></a>
-          </article>
-
-          <!-- Project 4: SOURCE — EventHub -->
-          <article class="flex flex-col rounded-2xl border border-slate-200 bg-slate-50 p-6 transition hover:border-brand-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-950">
-            <div class="mb-4 flex items-center justify-between">
-              <span class="flex h-11 w-11 items-center justify-center rounded-lg bg-brand-600/10 text-brand-600"><i data-lucide="boxes" class="h-5 w-5"></i></span>
-              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-semibold text-brand-700 dark:text-brand-500">Source</span>
-            </div>
-            <h3 class="text-lg font-semibold">EventHub — Multi-Container Networking Project</h3>
-            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">Built a 3-tier app to practice container networking fundamentals: created an isolated bridge network where services communicate by hostname via Docker's embedded DNS (no hard-coded IPs), exposed only required ports to the host while keeping the database and cache private, and enforced startup ordering with healthchecks and depends_on conditions. Reinforced concepts of network isolation, port mapping, service discovery, and the OS-level virtualization (namespaces/cgroups) that underpins containers.</p>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Docker</span>
-              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Docker Compose</span>
-              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Container Networking</span>
-              <span class="rounded-full bg-brand-600/10 px-2.5 py-1 text-xs font-medium text-brand-700 dark:text-brand-500">Service Discovery</span>
-            </div>
-            <a href="https://github.com/Maria6787/eventhub" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brand-600 transition hover:text-brand-700 dark:hover:text-brand-500">View Code on GitHub
               <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>
             </a>
           </article>
+    
         </div>
       </div>
     </section>
-
+    
     <!-- ============================= CONTACT ============================= -->
     <section id="contact" class="border-t border-slate-200 py-20 dark:border-slate-800">
       <div class="mx-auto max-w-2xl px-5">
